@@ -1,0 +1,1 @@
+# Lojinha-MecTRIA-2026
